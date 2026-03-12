@@ -1,0 +1,53 @@
+---
+title: "W07-Reflection Essay-Introduction to Positron"
+author: "Your Name"
+date: "`r format(Sys.time())`"
+format: 
+  html: 
+    toc: true
+    toc-depth: 4
+    number-sections: true
+    code-link: true
+    embed-resources: true
+editor: visual
+execute: 
+  freeze: auto
+---
+
+# Response to Essay Prompts
+
+# 1. Download and Install Positron. As you watch the videos in Step 1 and Step 3, follow the activities in the video and be familiar with Positron.
+
+Done
+
+# 2. Based on what you learned from Step 1 and Step 3, what do you like about Positron compared with RStudio?
+
+After watching the videos in Step 1 and Step 3, and using what we've learned in class, I think that Positron feels like a much more modern version of a coding environment when I compare it to RStudio. One of the main things I like is how the layout isn't as cluttered or rigid. I think the activity bar on the side makes it a lot easier to find my files and tools without having to search through a bunch of tabs, which is something that always frustrated me about the RStudio interface. It feels more like a workspace I can actually organize to fit how I work.
+
+I also really liked the new data explorer because I think it makes looking at my data much faster. In RStudio, you usually just see the rows and columns, but in Positron, I noticed there are small charts called sparklines right in the column headers. I was confused at first but I think this is a huge help because it lets me see if data is missing or how it's distributed without me having to run extra commands. I also like that I can use the temporary filters to check out specific parts of my data without worrying that I am actually changing the file I’m working on.
+
+Finally, I think the way Positron handles different languages and AI is a big improvement. Since I might want to use both R and Python, I think it is great that Positron lets me switch between them so easily in the same project. I was also pretty impressed by the AI assistant. I think being able to ask the computer to explain a plot to me or suggest some code to get started will save me a lot of time when I’m stuck. Overall, I just think Positron feels more user-friendly and powerful for a student like me than the older RStudio setup.
+
+# 3. In Step 4, the video demonstrates how you can use AI.
+
+## 3.1 Describe the various ways you can use AI inside Positron. Some are free while others are not. 
+
+There are several interesting ways to use AI in Positron, starting with the Positron Assistant. This tool is built directly into the sidebar, and I think its best feature is context awareness, which means it can see my code and errors without me needing to copy and paste anything. I also like that I can use inline edits to ask the AI to modify my code right inside my script just by using a keyboard shortcut. I think this will make tasks like fixing plots or creating tables much faster.
+
+I also learned about Databot, which is an extension specifically for exploratory data analysis. I think it is impressive because it uses a loop to write and run code autonomously to find patterns in a dataset. It can even combine messy files or write a full report for me. Regarding cost, I think it is helpful that Positron lets you choose your own model. While tools like GitHub Copilot are free for students, more advanced models usually require a paid subscription or an API key. I will be using what is free.
+
+## 3.2 Which AI tools have you installed or set up? Which AI tools did you find beneficial for you?
+
+I think that even though it took me a while to get everything working, following the videos thoroughly really helped me understand the setup process. I spent extra time making sure I was installing the right extensions and getting my account verified so that I could use the tools properly. I think that taking the time to be careful during the installation was beneficial because it helped me avoid the errors that usually happen when I rush through a new program.
+
+So far, I have installed the Databot extension and set up the Positron Assistant as demonstrated in the videos. Out of the tools I’ve tried, I think the Positron Assistant has been the most beneficial for me. I like how it can see the context of my scripts and explain errors directly in the sidebar, which I think makes it much easier to learn from my mistakes. I also think Databot is very helpful because it provides a quick way to explore new data without feeling overwhelmed by the code. Overall, these tools make the whole coding environment feel much more supportive for a beginner.
+
+## 3.3 I strongly recommend using GitHub Copilot, which is free if you apply for an education account.
+
+### 3.3.1 Apply for it and take a screenshot showing you were accepted into the education program. 
+
+### 3.3.2 Play with it and do you find it helpful or distracting? Please elaborate 
+
+# 4. Publish this report to GitHub Pages and provide a URL to the GitHub Pages for the report. 
+
+### Note that although both GitHub Pages and GitHub repo are online, they are different. GitHub Pages is a website publishing service that hosts the rendered HTML from a QMD file.

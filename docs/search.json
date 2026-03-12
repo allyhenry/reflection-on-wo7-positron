@@ -1,0 +1,79 @@
+[
+  {
+    "objectID": "index.html#describe-the-various-ways-you-can-use-ai-inside-positron.-some-are-free-while-others-are-not.",
+    "href": "index.html#describe-the-various-ways-you-can-use-ai-inside-positron.-some-are-free-while-others-are-not.",
+    "title": "W07-Reflection Essay-Introduction to Positron",
+    "section": "4.1 3.1 Describe the various ways you can use AI inside Positron. Some are free while others are not.",
+    "text": "4.1 3.1 Describe the various ways you can use AI inside Positron. Some are free while others are not.\nThere are several interesting ways to use AI in Positron, starting with the Positron Assistant. This tool is built directly into the sidebar, and I think its best feature is context awareness, which means it can see my code and errors without me needing to copy and paste anything. I also like that I can use inline edits to ask the AI to modify my code right inside my script just by using a keyboard shortcut. I think this will make tasks like fixing plots or creating tables much faster.\nI also learned about Databot, which is an extension specifically for exploratory data analysis. I think it is impressive because it uses a loop to write and run code autonomously to find patterns in a dataset. It can even combine messy files or write a full report for me. Regarding cost, I think it is helpful that Positron lets you choose your own model. While tools like GitHub Copilot are free for students, more advanced models usually require a paid subscription or an API key. I will be using what is free."
+  },
+  {
+    "objectID": "index.html#which-ai-tools-have-you-installed-or-set-up-which-ai-tools-did-you-find-beneficial-for-you",
+    "href": "index.html#which-ai-tools-have-you-installed-or-set-up-which-ai-tools-did-you-find-beneficial-for-you",
+    "title": "W07-Reflection Essay-Introduction to Positron",
+    "section": "4.2 3.2 Which AI tools have you installed or set up? Which AI tools did you find beneficial for you?",
+    "text": "4.2 3.2 Which AI tools have you installed or set up? Which AI tools did you find beneficial for you?\nI think that even though it took me a while to get everything working, following the videos thoroughly really helped me understand the setup process. I spent extra time making sure I was installing the right extensions and getting my account verified so that I could use the tools properly. I think that taking the time to be careful during the installation was beneficial because it helped me avoid the errors that usually happen when I rush through a new program.\nSo far, I have installed the Databot extension and set up the Positron Assistant as demonstrated in the videos. Out of the tools I’ve tried, I think the Positron Assistant has been the most beneficial for me. I like how it can see the context of my scripts and explain errors directly in the sidebar, which I think makes it much easier to learn from my mistakes. I also think Databot is very helpful because it provides a quick way to explore new data without feeling overwhelmed by the code. Overall, these tools make the whole coding environment feel much more supportive for a beginner."
+  },
+  {
+    "objectID": "index.html#i-strongly-recommend-using-github-copilot-which-is-free-if-you-apply-for-an-education-account.",
+    "href": "index.html#i-strongly-recommend-using-github-copilot-which-is-free-if-you-apply-for-an-education-account.",
+    "title": "W07-Reflection Essay-Introduction to Positron",
+    "section": "4.3 3.3 I strongly recommend using GitHub Copilot, which is free if you apply for an education account.",
+    "text": "4.3 3.3 I strongly recommend using GitHub Copilot, which is free if you apply for an education account.\n\n4.3.1 3.3.1 Apply for it and take a screenshot showing you were accepted into the education program.\nDr. Jung, you and I spoke in class about how they won’t accept me because of my location which is in Colorado as you know. I’ve attached both my surgeon’s note and my DRC approvals when applying, they won’t accept either."
+  },
+  {
+    "objectID": "class3-11-Henry,Ally.html",
+    "href": "class3-11-Henry,Ally.html",
+    "title": "Data Wrangling with R",
+    "section": "",
+    "text": "Overview\n  \n  Learning Outcomes\n  \n  Introduction to Data Wrangling\n  \n  Loading Packages\n  Tibbles vs Data frames\n  Data Wrangling with dplyr"
+  },
+  {
+    "objectID": "class3-11-Henry,Ally.html#learning-outcomes",
+    "href": "class3-11-Henry,Ally.html#learning-outcomes",
+    "title": "Data Wrangling with R",
+    "section": "Learning Outcomes",
+    "text": "Learning Outcomes\nBy the end of this module, you will be able to:\n-Describe the concept of Data Wrangling. -Describe how Tibbles are different from data frames -Explain how to convert wide or long data to “Tidy” data -Explain how to merge relational data sets using join functions. (Next module) -Explain how to use grouped mutates and filter together. -Be familiar with major dplyr functions for transforming data. -Create a new variable with mutate and case when). -Use the pipe operator to shape the data to prepare for analysis and visualization\n\n\n\n\n\n\nTip\n\n\n\nTo use mouse multi-cursor editing feature, do the following steps: 1. Select the text you want to edit. 2. Press ‘shift + alt/option + i’ to place a cursor at the end of each selected line. 3. You can now edit all the selected text simultaneously."
+  },
+  {
+    "objectID": "class3-11-Henry,Ally.html#loading-packages",
+    "href": "class3-11-Henry,Ally.html#loading-packages",
+    "title": "Data Wrangling with R",
+    "section": "Loading Packages",
+    "text": "Loading Packages\nNote:\n-To add a “code chunk, you can use the keyboard shortcut, but it depends on which mode you are in:\n-In visual mode: Ctrl + Alt + I (Windows/Linux) or Cmd + Option + I' (Mac) in Studio.\n\n-In Source mode: 'Crol + Shift + I' (Windows/Linux) or 'Cmd + Shift + I' (Mac) in Studio.\n\n# install.packages(\"tidyverse\")\n# install.packages (\"nycflights13\")\nlibrary(tidyverse)\n\n── Attaching core tidyverse packages ──────────────────────── tidyverse 2.0.0 ──\n✔ dplyr     1.2.0     ✔ readr     2.1.6\n✔ forcats   1.0.1     ✔ stringr   1.6.0\n✔ ggplot2   4.0.1     ✔ tibble    3.3.1\n✔ lubridate 1.9.5     ✔ tidyr     1.3.2\n✔ purrr     1.2.1     \n── Conflicts ────────────────────────────────────────── tidyverse_conflicts() ──\n✖ dplyr::filter() masks stats::filter()\n✖ dplyr::lag()    masks stats::lag()\nℹ Use the conflicted package (&lt;http://conflicted.r-lib.org/&gt;) to force all conflicts to become errors\n\nlibrary(nycflights13)"
+  },
+  {
+    "objectID": "class3-11-Henry,Ally.html#tibbles-vs-data-frames",
+    "href": "class3-11-Henry,Ally.html#tibbles-vs-data-frames",
+    "title": "Data Wrangling with R",
+    "section": "Tibbles vs Data frames",
+    "text": "Tibbles vs Data frames\n\nclass (mtcars)\n\n[1] \"data.frame\"\n\ncars.tib &lt;- mtcars %&gt;%\n  rownames_to_column() %&gt;%\n  as_tibble() %&gt;%\n  rename(model = rowname)\ncars.tib\n\n# A tibble: 32 × 12\n   model         mpg   cyl  disp    hp  drat    wt  qsec    vs    am  gear  carb\n   &lt;chr&gt;       &lt;dbl&gt; &lt;dbl&gt; &lt;dbl&gt; &lt;dbl&gt; &lt;dbl&gt; &lt;dbl&gt; &lt;dbl&gt; &lt;dbl&gt; &lt;dbl&gt; &lt;dbl&gt; &lt;dbl&gt;\n 1 Mazda RX4    21       6  160    110  3.9   2.62  16.5     0     1     4     4\n 2 Mazda RX4 …  21       6  160    110  3.9   2.88  17.0     0     1     4     4\n 3 Datsun 710   22.8     4  108     93  3.85  2.32  18.6     1     1     4     1\n 4 Hornet 4 D…  21.4     6  258    110  3.08  3.22  19.4     1     0     3     1\n 5 Hornet Spo…  18.7     8  360    175  3.15  3.44  17.0     0     0     3     2\n 6 Valiant      18.1     6  225    105  2.76  3.46  20.2     1     0     3     1\n 7 Duster 360   14.3     8  360    245  3.21  3.57  15.8     0     0     3     4\n 8 Merc 240D    24.4     4  147.    62  3.69  3.19  20       1     0     4     2\n 9 Merc 230     22.8     4  141.    95  3.92  3.15  22.9     1     0     4     2\n10 Merc 280     19.2     6  168.   123  3.92  3.44  18.3     1     0     4     4\n# ℹ 22 more rows\n\nclass(cars.tib)\n\n[1] \"tbl_df\"     \"tbl\"        \"data.frame\"\n\ntypeof(cars.tib)\n\n[1] \"list\""
+  },
+  {
+    "objectID": "class3-11-Henry,Ally.html#data-wrangling-with-dplyr",
+    "href": "class3-11-Henry,Ally.html#data-wrangling-with-dplyr",
+    "title": "Data Wrangling with R",
+    "section": "Data Wrangling with dplyr",
+    "text": "Data Wrangling with dplyr\n\ndata()\n\nData sets in package ‘nycflights13’\n-airlines -airports -flights* -planes -weather\n\nflights_df &lt;- flights\nflights_df %&gt;%\n  count(year, month) %&gt;%\n  arrange(desc(n)) %&gt;%\n  ggplot(aes(x = factor(month), y = n, fill = factor(month))) +\n  geom_col()"
+  },
+  {
+    "objectID": "Henry, Allyson-W07-Reflection Essay-Intro-positron.html#describe-the-various-ways-you-can-use-ai-inside-positron.-some-are-free-while-others-are-not.",
+    "href": "Henry, Allyson-W07-Reflection Essay-Intro-positron.html#describe-the-various-ways-you-can-use-ai-inside-positron.-some-are-free-while-others-are-not.",
+    "title": "W07-Reflection Essay-Introduction to Positron",
+    "section": "4.1 3.1 Describe the various ways you can use AI inside Positron. Some are free while others are not.",
+    "text": "4.1 3.1 Describe the various ways you can use AI inside Positron. Some are free while others are not.\nThere are several interesting ways to use AI in Positron, starting with the Positron Assistant. This tool is built directly into the sidebar, and I think its best feature is context awareness, which means it can see my code and errors without me needing to copy and paste anything. I also like that I can use inline edits to ask the AI to modify my code right inside my script just by using a keyboard shortcut. I think this will make tasks like fixing plots or creating tables much faster.\nI also learned about Databot, which is an extension specifically for exploratory data analysis. I think it is impressive because it uses a loop to write and run code autonomously to find patterns in a dataset. It can even combine messy files or write a full report for me. Regarding cost, I think it is helpful that Positron lets you choose your own model. While tools like GitHub Copilot are free for students, more advanced models usually require a paid subscription or an API key. I will be using what is free."
+  },
+  {
+    "objectID": "Henry, Allyson-W07-Reflection Essay-Intro-positron.html#which-ai-tools-have-you-installed-or-set-up-which-ai-tools-did-you-find-beneficial-for-you",
+    "href": "Henry, Allyson-W07-Reflection Essay-Intro-positron.html#which-ai-tools-have-you-installed-or-set-up-which-ai-tools-did-you-find-beneficial-for-you",
+    "title": "W07-Reflection Essay-Introduction to Positron",
+    "section": "4.2 3.2 Which AI tools have you installed or set up? Which AI tools did you find beneficial for you?",
+    "text": "4.2 3.2 Which AI tools have you installed or set up? Which AI tools did you find beneficial for you?\nI think that even though it took me a while to get everything working, following the videos thoroughly really helped me understand the setup process. I spent extra time making sure I was installing the right extensions and getting my account verified so that I could use the tools properly. I think that taking the time to be careful during the installation was beneficial because it helped me avoid the errors that usually happen when I rush through a new program.\nSo far, I have installed the Databot extension and set up the Positron Assistant as demonstrated in the videos. Out of the tools I’ve tried, I think the Positron Assistant has been the most beneficial for me. I like how it can see the context of my scripts and explain errors directly in the sidebar, which I think makes it much easier to learn from my mistakes. I also think Databot is very helpful because it provides a quick way to explore new data without feeling overwhelmed by the code. Overall, these tools make the whole coding environment feel much more supportive for a beginner."
+  },
+  {
+    "objectID": "Henry, Allyson-W07-Reflection Essay-Intro-positron.html#i-strongly-recommend-using-github-copilot-which-is-free-if-you-apply-for-an-education-account.",
+    "href": "Henry, Allyson-W07-Reflection Essay-Intro-positron.html#i-strongly-recommend-using-github-copilot-which-is-free-if-you-apply-for-an-education-account.",
+    "title": "W07-Reflection Essay-Introduction to Positron",
+    "section": "4.3 3.3 I strongly recommend using GitHub Copilot, which is free if you apply for an education account.",
+    "text": "4.3 3.3 I strongly recommend using GitHub Copilot, which is free if you apply for an education account.\n\n4.3.1 3.3.1 Apply for it and take a screenshot showing you were accepted into the education program.\n\n\n4.3.2 3.3.2 Play with it and do you find it helpful or distracting? Please elaborate"
+  }
+]
